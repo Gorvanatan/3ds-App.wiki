@@ -76,4 +76,4 @@ Console images are bundled locally in `src/assets/images/`.
 
 - Game data provided by [RAWG.io](https://rawg.io)
 - Console imagery sourced from Wikimedia Commons
-- Built by <your name> for <your module code / lecturer name>, <your college>, 2026
+- Built by Gorvanatan, 2026
