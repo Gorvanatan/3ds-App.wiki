@@ -21,7 +21,7 @@ The project originally started as a 3DS-only encyclopedia but was expanded to co
 To run the app locally after cloning:
 
 ```bash
-git clone (https://github.com/Gorvanatan/3ds-App)
+git clone https://github.com/Gorvanatan/3ds-App
 cd 3DS-App
 npm install
 ionic serve
