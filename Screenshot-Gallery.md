@@ -4,6 +4,7 @@ Screenshots of the app
 
 ## Home
 Main home page
+<img width="1892" height="938" alt="Screenshot 2026-04-24 110445" src="https://github.com/user-attachments/assets/e8dfe358-4b2b-40b1-8952-89713b548f48" />
 
 ## Models List
 Model list page
