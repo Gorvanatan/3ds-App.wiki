@@ -34,3 +34,7 @@ Compare empty
 ## Compare — Side-by-Side Results
 Compare in usage, 2 devices selected 
 <img width="1911" height="950" alt="Screenshot 2026-04-24 110751" src="https://github.com/user-attachments/assets/01247e32-f95e-41cf-8a23-16e481a9bfc9" />
+
+## Share
+Share button in usage (capacitor) 
+<img width="1169" height="2531" alt="a0e46bce-5145-4052-bcef-bf900cae685e" src="https://github.com/user-attachments/assets/09e7507b-3c1a-460c-b619-563a80cd621b" />
