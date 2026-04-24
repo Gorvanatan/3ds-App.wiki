@@ -18,8 +18,7 @@ Model detail page
 Popular games (API in usage)
 <img width="1910" height="919" alt="Screenshot 2026-04-24 110825" src="https://github.com/user-attachments/assets/9b433e56-e29e-4bc6-89f2-dc7c733e9c04" />
 
-## 
-Favourites — Empty State
+## Favourites — Empty State
 Favourites but empty 
 <img width="1912" height="947" alt="Screenshot 2026-04-24 110609" src="https://github.com/user-attachments/assets/fd1c2818-9d55-4d9e-bead-3aff52b36e2a" />
 
